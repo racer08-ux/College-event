@@ -1,14 +1,20 @@
-# College Event Registration Counter
+## College Event Registration Counter
 
-print("Welcome to College Event Registration")  # Display welcome message
-count = 0  # Initialize participant count
-n = int(input("Enter number of students: "))  # Get total students
-for i in range(n):  # Repeat registration for each student
+## About
 
-    name = input("Enter student name: ")  # Get student name
+This is a simple Python project that manages student registrations for a college event.
 
-    print(name, "registered successfully!")  # Confirm registration
+## Features
 
-    count = count + 1  # Increase participant count
-print("Total registered participants:", count)  # Display total count
+- Enter the number of students
+- Collect student names
+- Confirm successful registration
+- Display the total number of registered participants
 
+## Technology Used
+
+- Python
+
+## Author
+
+racer08-ux
